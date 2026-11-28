@@ -102,6 +102,7 @@ const personNode = {
     name: PERSON.name,
     alternateName: PERSON.alternateNames,
     jobTitle: PERSON.jobTitle,
+    worksFor: { '@type': 'Organization', name: 'HadesReality (Pvt) Ltd', address: { '@type': 'PostalAddress', addressLocality: 'Wattala', addressCountry: 'LK' } },
     url: `${SITE_URL}/`,
     image: abs(PERSON.image),
     sameAs: PERSON.sameAs,
@@ -248,7 +249,7 @@ export const ROUTES = [
         file: 'about.html',
         title: 'About Hasindu Nagolla – Education, Experience & Certifications',
         description:
-            'Background of Hasindu Nagolla: BSc (Hons) Software Engineering student at the Open University of Sri Lanka, intern software engineer, and creator of HasiiMusicBot.',
+            'Background of Hasindu Nagolla: BSc (Hons) Software Engineering student at the Open University of Sri Lanka, intern software engineer at HadesReality (Pvt) Ltd, and creator of HasiiMusicBot.',
         image: DEFAULT_IMAGE,
         type: 'profile',
         priority: '0.7',

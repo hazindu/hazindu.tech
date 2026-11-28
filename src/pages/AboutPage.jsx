@@ -1,6 +1,20 @@
 import React from 'react';
 
 export default function AboutPage() {
+    const experience = [
+        {
+            role: "Intern Software Engineer",
+            company: "HadesReality (Pvt) Ltd",
+            location: "Wattala, Sri Lanka",
+            date: "Oct 2026 - Dec 2026",
+            points: [
+                "Participating in software development and implementation of web-based applications and business solutions.",
+                "Supporting social media marketing activities, including content creation, promotional designs, and digital campaigns."
+            ],
+            skills: "Web Development, Business Solutions, Content Creation, Digital Marketing"
+        }
+    ];
+
     const education = [
         {
             institution: "Open University of Sri Lanka",
@@ -125,6 +139,47 @@ export default function AboutPage() {
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
+
+                {/* Work Experience */}
+                <div className="mb-16 animate-on-scroll is-visible" style={{ animationDelay: '0.05s' }}>
+                    <div className="flex items-center gap-3 mb-6">
+                        <div className="w-10 h-10 rounded-xl bg-brand-primary/10 flex items-center justify-center text-brand-primary">
+                            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <h2 className="text-2xl font-bold text-brand-dark">Work Experience</h2>
+                    </div>
+
+                    <div className="space-y-6">
+                        {experience.map((job, index) => (
+                            <div key={index} className="bg-white border border-gray-100 rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col sm:flex-row gap-6 hover:shadow-md transition-shadow">
+                                <div className="flex-1">
+                                    <h3 className="text-xl font-bold text-brand-dark mb-1">{job.company}</h3>
+                                    <p className="text-brand-primary font-medium text-sm mb-1">{job.role}</p>
+                                    <p className="flex items-center gap-1.5 text-xs text-gray-400 font-semibold uppercase tracking-wider mb-4">
+                                        <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                                        {job.location}
+                                    </p>
+                                    <ul className="space-y-2 mb-4">
+                                        {job.points.map((point, i) => (
+                                            <li key={i} className="flex items-start gap-3 text-gray-500 text-sm leading-relaxed">
+                                                <span className="mt-2 w-1.5 h-1.5 rounded-full bg-brand-primary shrink-0" aria-hidden="true"></span>
+                                                <span>{point}</span>
+                                            </li>
+                                        ))}
+                                    </ul>
+                                    {job.skills && (
+                                        <p className="text-sm"><span className="font-semibold text-gray-700">Skills:</span> <span className="text-gray-500">{job.skills}</span></p>
+                                    )}
+                                </div>
+                                <div className="sm:text-right shrink-0">
+                                    <span className="inline-block px-3 py-1 bg-gray-50 text-gray-500 rounded-lg text-sm font-semibold border border-gray-100">{job.date}</span>
+                                </div>
+                            </div>
+                        ))}
                     </div>
                 </div>
 
