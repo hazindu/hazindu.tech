@@ -209,7 +209,7 @@ export default function HasiiMusicBot() {
                                 </li>
                                 <li>
                                     <p className="text-[11px] font-bold uppercase tracking-wider text-gray-400">Website</p>
-                                    <a href={links.website} target="_blank" rel="noopener" className="font-semibold text-brand-primary hover:underline">hasiimusic.hasindunagolla.live</a>
+                                    <a href={links.website} target="_blank" rel="noopener" className="font-semibold text-brand-primary hover:underline">hasiimusic.hazindu.tech</a>
                                 </li>
                                 <li>
                                     <p className="text-[11px] font-bold uppercase tracking-wider text-gray-400">License</p>

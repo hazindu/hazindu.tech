@@ -87,7 +87,7 @@ function renderHasiiBody() {
   <ul>
     <li>Source code: ${link(l.github, 'github.com/hazindu/HasiiMusicBot')}</li>
     <li>Telegram bot: ${link(l.telegram, l.telegramHandle)}</li>
-    <li>Website: ${link(l.website, 'hasiimusic.hasindunagolla.live')}</li>
+    <li>Website: ${link(l.website, 'hasiimusic.hazindu.tech')}</li>
     <li>Developer: ${link(PERSON.telegram, 'Hasindu Nagolla on Telegram')}</li>
   </ul>
   <h2>Frequently asked questions</h2>

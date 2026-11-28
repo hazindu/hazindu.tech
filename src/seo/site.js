@@ -1,7 +1,7 @@
 // Shared SEO data. Plain JS (no JSX) so both the React app and the
 // build-time prerender plugin in vite.config.js can import it.
 
-export const SITE_URL = 'https://www.hasindunagolla.live';
+export const SITE_URL = 'https://www.hazindu.tech';
 export const SITE_NAME = 'Hasindu Nagolla';
 export const DEFAULT_IMAGE = '/assets/profile-img.webp';
 
@@ -40,7 +40,7 @@ export const HASII = {
         license: 'https://github.com/hazindu/HasiiMusicBot/blob/main/LICENSE',
         telegram: 'https://t.me/HasiMusicBot',
         telegramHandle: '@HasiMusicBot',
-        website: 'https://hasiimusic.hasindunagolla.live/',
+        website: 'https://hasiimusic.hazindu.tech/',
     },
     stats: [
         { value: '600+', label: 'Served chats' },
