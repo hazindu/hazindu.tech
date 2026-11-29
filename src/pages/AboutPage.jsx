@@ -1,20 +1,7 @@
 import React from 'react';
+import { experience } from '../data/experience';
 
 export default function AboutPage() {
-    const experience = [
-        {
-            role: "Intern Software Engineer",
-            company: "HadesReality (Pvt) Ltd",
-            location: "Wattala, Sri Lanka",
-            date: "Oct 2026 - Dec 2026",
-            points: [
-                "Participating in software development and implementation of web-based applications and business solutions.",
-                "Supporting social media marketing activities, including content creation, promotional designs, and digital campaigns."
-            ],
-            skills: "Web Development, Business Solutions, Content Creation, Digital Marketing"
-        }
-    ];
-
     const education = [
         {
             institution: "Open University of Sri Lanka",
@@ -172,7 +159,7 @@ export default function AboutPage() {
                                         ))}
                                     </ul>
                                     {job.skills && (
-                                        <p className="text-sm"><span className="font-semibold text-gray-700">Skills:</span> <span className="text-gray-500">{job.skills}</span></p>
+                                        <p className="text-sm"><span className="font-semibold text-gray-700">Skills:</span> <span className="text-gray-500">{job.skills.join(', ')}</span></p>
                                     )}
                                 </div>
                                 <div className="sm:text-right shrink-0">

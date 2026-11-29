@@ -13,7 +13,7 @@ export default function Navbar() {
 
       // The section tracker is only needed on the home page.
       if (location.pathname === "/") {
-        const sections = ["about", "skills", "work"];
+        const sections = ["about", "experience", "skills", "work"];
         let current = "home";
 
         for (const section of sections) {
@@ -86,6 +86,11 @@ export default function Navbar() {
               <li>
                 <a className={getLinkClass("about")} href="/#about">
                   About
+                </a>
+              </li>
+              <li>
+                <a className={getLinkClass("experience")} href="/#experience">
+                  Experience
                 </a>
               </li>
               <li>
@@ -162,6 +167,15 @@ export default function Navbar() {
                 className={getLinkClass("about").replace("text-sm pb-1", "")}
               >
                 About
+              </a>
+            </li>
+            <li>
+              <a
+                href="/#experience"
+                onClick={() => setIsMenuOpen(false)}
+                className={getLinkClass("experience").replace("text-sm pb-1", "")}
+              >
+                Experience
               </a>
             </li>
             <li>
